@@ -38,5 +38,8 @@
   "optionalDependencies": {
     "@1claw/shroud-sidecar-linux-x64": "^1.0.0",
     "@1claw/shroud-sidecar-darwin-arm64": "^1.0.0"
+  },
+  "overrides": {
+    "vite": "^8.3.7"
   }
 }
